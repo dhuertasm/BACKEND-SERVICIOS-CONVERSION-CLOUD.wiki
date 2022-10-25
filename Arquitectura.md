@@ -1,5 +1,3 @@
-# **Arquitectura del Sistema**
-
 ## Diagrama de modelo de contexto
 
 ![imagen](https://user-images.githubusercontent.com/98704646/197671230-573a57fb-54a1-44cc-9c76-cb0d928562fd.png)
