@@ -1,6 +1,6 @@
 # Postman
 
-Por favor descargu la coleccion del siguiente link e importela en postaman: 
+Dscarcargue la colección que contiene las peticiones a la aplicación del siguiente link e importela en postaman: 
 
 https://uniandes-my.sharepoint.com/:f:/g/personal/je_bedoya_uniandes_edu_co/EhBrJvRdlYJKqXJlPHK7uCsBHuDRgQqF_2dWqVNuczrjmQ?e=N1gmK3
 
