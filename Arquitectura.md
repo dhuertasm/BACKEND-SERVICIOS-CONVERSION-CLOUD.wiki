@@ -8,7 +8,7 @@ El sistema de conversion de formato de musica expondra unas API's que permitiran
 
 ![imagen](https://user-images.githubusercontent.com/98704646/197669817-988301df-31df-494f-a288-839b3669d828.png)
 
-La aplicacion de _conversion_ tendra un backend que expondra API REST los servicios que ofrece la aplicación. El componente Lógica-Control se comunicará directamente con la base de datos para la lectura/escritura de data.
+La aplicacion de conversion tendra un backend que expondra API REST los servicios que ofrece la aplicación. El componente Lógica-Control se comunicará directamente con la base de datos para la lectura/escritura de data.
 
 ## Diagrama de dominio
 
