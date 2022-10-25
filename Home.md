@@ -1,6 +1,4 @@
-# Welcome to Conversion Aplication wiki!
-
-### Integrantes
+# Integrantes
 
 | Nombre | Correo | 
 |---|---|
