@@ -8,6 +8,8 @@ El sistema de conversion de formato de musica expondra unas API's que permitiran
 
 ![imagen](https://user-images.githubusercontent.com/98704646/198915185-d20d89b1-41db-430d-a61a-de76276ee72a.png)
 
+
+## Componentes nube
 ![imagen](https://user-images.githubusercontent.com/98704646/198915223-c9624dec-5ec4-490c-a98e-1ba332f2dfa7.png)
 
 
