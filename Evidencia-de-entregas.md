@@ -7,3 +7,5 @@ https://clipchamp.com/watch/TUJESKWsxOR
 # Semana-3: Arquitectura cloud v1
 
 Video de sustentacion de las actividades realizadas
+
+https://clipchamp.com/watch/EH6absqIKKQ
