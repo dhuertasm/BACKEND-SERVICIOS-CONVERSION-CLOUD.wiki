@@ -1,9 +1,9 @@
-# Semana-2
+# Semana-2: Arquitectura tradicional
 
-Video de sustentacion de arquitectura tradicional
+Video de evidencia
 
 https://clipchamp.com/watch/TUJESKWsxOR
 
-# Semana-3
+# Semana-3: Arquitectura cloud v1
 
-Video de sustentacion de para arquitectura cloud. 
+Video de sustentacion de las actividades realizadas
