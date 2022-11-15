@@ -10,7 +10,7 @@ El sistema de conversion de formato de musica expondra unas API's que permitiran
 
 
 ## Componentes nube
-![imagen](https://user-images.githubusercontent.com/98704646/198915223-c9624dec-5ec4-490c-a98e-1ba332f2dfa7.png)
+![image](https://user-images.githubusercontent.com/98715201/201824278-711bc173-19f8-4d29-a8cf-bd22d2c6febf.png)
 
 
 La aplicacion de conversion tendra un backend que expondra API REST los servicios que ofrece la aplicación. El componente Lógica-Control se comunicará directamente con la base de datos para la lectura/escritura de data.
