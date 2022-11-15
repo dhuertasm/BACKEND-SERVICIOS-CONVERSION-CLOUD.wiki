@@ -9,3 +9,9 @@ https://clipchamp.com/watch/TUJESKWsxOR
 Video de sustentacion de las actividades realizadas
 
 https://clipchamp.com/watch/EH6absqIKKQ
+
+# Semana-4: Arquitectura cloud v2 scaling
+
+Video de sustentacion de las actividades realizadas
+
+https://clipchamp.com/watch/EH6absqIKKQ
