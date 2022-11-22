@@ -16,7 +16,7 @@ Video de sustentacion de las actividades realizadas
 
 https://clipchamp.com/watch/DK5RzV8KGfj
 
-# Semana-5: Arquitectura cloud v2 scaling web workers
+# Semana-6: Arquitectura cloud v2 scaling web workers
 
 Video de sustentacion de las actividades realizadas
 
