@@ -6,6 +6,8 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/Ea4H
 
 https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EZwcCZYVYA5Imviy0nSbPkkBkTBeUCPasJwXE2XxHsLlTw?e=7fDc4f
 
-# Entorno Cloud (Semana 5)
+# Entorno Cloud - Scaling web server (Semana 5)
 
 https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EQ2_DEV9DSZBmlHWVQxCGCwBFWFVSS38abAASvdkBHEtTA?e=twKMTY
+
+# Entorno Cloud - Scaling worker (Semana 6)
