@@ -11,3 +11,5 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EZwc
 https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EQ2_DEV9DSZBmlHWVQxCGCwBFWFVSS38abAASvdkBHEtTA?e=twKMTY
 
 # Entorno Cloud - Scaling worker (Semana 6)
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EfwqdR8g-BxMkl--wROjHssBLnKHR706RlLT-PmN_goGLg?e=Rgl8IB
