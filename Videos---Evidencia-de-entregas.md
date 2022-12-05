@@ -22,3 +22,9 @@ Video de sustentacion de las actividades realizadas
 
 https://clipchamp.com/watch/RwufeDAQX79
 
+# Semana-8: Arquitectura cloud v2 despliegue PaaS App Engine
+
+Video de sustentacion de las actividades realizadas
+
+https://clipchamp.com/watch/RwufeDAQX79
+
